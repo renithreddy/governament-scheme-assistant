@@ -1,0 +1,17 @@
+[
+  {
+    "question": "monthly transport allowance for a person with orthopaedic disability",
+    "profile": {"state": "Puducherry", "gender": "any", "age": 30},
+    "expected": "gtadap"
+  },
+  {
+    "question": "free bus travel for women",
+    "profile": {"state": "Tamil Nadu", "gender": "female", "age": 30},
+    "expected": "tnztbtsfw"
+  },
+  {
+    "question": "financial help for marriage of daughter of a driver",
+    "profile": {"state": "Madhya Pradesh", "gender": "any", "age": 35},
+    "expected": "mvdcws-ma"
+  }
+]
