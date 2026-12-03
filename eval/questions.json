@@ -1,0 +1,103 @@
+
+[
+  {
+    "question": "financial assistance for girls pursuing higher education",
+    "profile": {"state": "Telangana", "gender": "female", "age": 19},
+    "expected": "cmossm"
+  },
+  {
+    "question": "government support for farmers to purchase seeds",
+    "profile": {"state": "Telangana", "gender": "male", "age": 45},
+    "expected": "kcc"
+  },
+  {
+    "question": "pension benefits for senior citizens",
+    "profile": {"state": "Tamil Nadu", "gender": "any", "age": 65},
+    "expected": "dalps"
+  },
+  {
+    "question": "financial support for widowed women",
+    "profile": {"state": "Telangana", "gender": "female", "age": 40},
+    "expected": "rmewf"
+  },
+  {
+    "question": "scholarship for students belonging to scheduled castes",
+    "profile": {"state": "Telangana", "gender": "any", "age": 20},
+    "expected": "icar-pms-scstc"
+  },
+  {
+    "question": "financial assistance for starting a small business",
+    "profile": {"state": "Karnataka", "gender": "male", "age": 28},
+    "expected": "pmegp"
+  },
+  {
+    "question": "government housing assistance for poor families",
+    "profile": {"state": "Maharashtra", "gender": "female", "age": 35},
+    "expected": "ycmvyfvjnts"
+  },
+  {
+    "question": "free education support for school students",
+    "profile": {"state": "Tamil Nadu", "gender": "any", "age": 14},
+    "expected": "nmmss"
+  },
+  {
+    "question": "health insurance schemes for low income families",
+    "profile": {"state": "Rajasthan", "gender": "any", "age": 38},
+    "expected": "mcsby"
+  },
+  {
+    "question": "financial assistance for marriage of economically weaker families",
+    "profile": {"state": "Madhya Pradesh", "gender": "female", "age": 24},
+    "expected": "mvdcws-ma"
+  },
+  {
+    "question": "subsidy for purchasing agricultural equipment",
+    "profile": {"state": "Gujarat", "gender": "male", "age": 42},
+    "expected": "mmams"
+  },
+  {
+    "question": "monthly financial assistance for persons with disabilities",
+    "profile": {"state": "Puducherry", "gender": "any", "age": 30},
+    "expected": "gtadap"
+  },
+  {
+    "question": "employment opportunities and skill training for unemployed youth",
+    "profile": {"state": "Telangana", "gender": "male", "age": 23},
+    "expected": "flexi-mou"
+  },
+  {
+    "question": "financial benefits for pregnant women",
+    "profile": {"state": "Andhra Pradesh", "gender": "female", "age": 26},
+    "expected": "pmmvy"
+  },
+  {
+    "question": "loan assistance for women entrepreneurs",
+    "profile": {"state": "Maharashtra", "gender": "female", "age": 32},
+    "expected": "pmegp"
+  },
+  {
+    "question": "benefits available for construction workers",
+    "profile": {"state": "Punjab", "gender": "male", "age": 35},
+    "expected": "gsspbocwwb"
+  },
+  {
+    "question": "financial support for fishermen",
+    "profile": {"state": "Kerala", "gender": "male", "age": 40},
+    "expected": "nswf"
+  },
+  {
+    "question": "government pension for elderly women",
+    "profile": {"state": "Tamil Nadu", "gender": "female", "age": 70},
+    "expected": "dalps"
+  },
+  {
+    "question": "assistance for self help groups to start businesses",
+    "profile": {"state": "Telangana", "gender": "female", "age": 35},
+    "expected": "day-nrlm"
+  },
+  {
+    "question": "financial support for students studying engineering",
+    "profile": {"state": "Karnataka", "gender": "any", "age": 21},
+    "expected": "ai-tgses"
+  }
+]
